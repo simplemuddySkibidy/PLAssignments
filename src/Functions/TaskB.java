@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
 public class TaskB {
     public static void print(int a){

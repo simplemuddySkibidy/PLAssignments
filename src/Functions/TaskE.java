@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
     public class TaskE{
         public static boolean isPrime(int n){

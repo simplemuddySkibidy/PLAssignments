@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
     public class TaskA{
         public static void printStrip(int a, char b){

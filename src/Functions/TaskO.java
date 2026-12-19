@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
 public class TaskO {
     public static boolean isPalindrome(int n) {

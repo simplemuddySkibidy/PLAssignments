@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
 public class TaskC {
     public static void printInvertedPyramid(int n) {

@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
     public class TaskG {
         public static void factorial(int n){

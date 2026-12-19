@@ -1,3 +1,5 @@
+package Functions;
+
 import java.util.Scanner;
     public class TaskI {
         public static boolean isArmstrong(int n){
